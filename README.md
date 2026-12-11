@@ -8,6 +8,7 @@ read the conversations of your **Facebook Pages** and **Instagram professional a
 It prints JSON, so it works equally well for scripts and for AI agents that run shell commands.
 
 You use **your own Meta app**: no third-party server, and your tokens never leave your machine.
+See the [privacy policy](PRIVACY.md), which you can also use as your app's privacy policy URL.
 
 > **Instagram DMs from customers need App Review.** In development mode (Standard Access) Meta only exposes
 > Instagram conversations with people who have a role on your app (admins, developers, testers). To read and
