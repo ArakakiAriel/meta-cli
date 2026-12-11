@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+*.log
+*.tgz
+
+# Local secrets — meta-cli stores credentials outside the repo, never commit them
+.env
+.env.*
+!.env.example
+config.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
